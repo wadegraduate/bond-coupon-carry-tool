@@ -1,0 +1,7 @@
+bond_id,description,currency,coupon_type,coupon_rate,float_index,float_spread,freq,day_count,issue_date,maturity_date,call_date,call_price
+CAN-3.50-2031,Canada government 3.50% 2031,CAD,fixed,3.50,,,2,ACT/365,2021-06-01,2031-06-01,,
+UST-4.50-2034,US Treasury 4.50% 2034,USD,fixed,4.25,,,2,ACT/ACT,2024-11-15,2034-11-15,,
+UKT-4.25-2036,UK gilt 4.25% 2036,GBP,fixed,4.25,,,2,ACT/ACT,2025-12-07,2036-12-07,,
+DBR-2.50-2035,German Bund 2.50% 2035,EUR,fixed,2.50,,,1,ACT/ACT,2025-02-15,2035-02-15,,
+CORP-FRN-2028,US corporate FRN SOFR+0.90% 2028,USD,float,,SOFR,0.90,4,ACT/360,2025-11-16,2028-11-16,,
+CORP-5.00-2030C,US corporate 5.00% 2030 callable,USD,fixed,5.00,,,2,30/360,2025-11-01,2030-11-01,2026-11-01,100
